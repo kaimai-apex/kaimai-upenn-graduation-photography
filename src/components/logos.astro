@@ -1,18 +1,23 @@
 ---
 // @ts-ignore
 import { Icon } from "astro-icon/components";
+import Link from "@/components/ui/link.astro";
 ---
 
 <div class="mt-24">
-  <h2 class="text-center text-slate-500">Works with your technologies</h2>
+  <h2 class="text-center text-slate-500">Explore Kai Mai Photography</h2>
   <div class="flex gap-8 md:gap-20 items-center justify-center mt-10 flex-wrap">
+    <Icon class="size-8 md:size-12" name="bx:bxs-heart" />
+    <Icon class="size-8 md:size-12" name="bx:bxs-briefcase" />
+    <Icon class="size-8 md:size-12" name="bx:bxs-camera-movie" />
+    <Icon class="size-8 md:size-12" name="bx:bxs-plane-alt" />
+    <Icon class="size-8 md:size-12" name="bx:bxs-home-heart" />
+    <Icon class="size-8 md:size-12" name="bx:bxs-star" />
 
-    <Icon class="size-8 md:size-12" name="simple-icons:react" />
-    <Icon class="size-8 md:size-12" name="simple-icons:svelte" />
-    <Icon class="size-8 md:size-12" name="simple-icons:astro" />
-    <Icon class="size-8 md:size-16" name="simple-icons:tailwindcss" />
-    <Icon class="size-8 md:size-16" name="simple-icons:alpinedotjs" />
-    <Icon class="size-8 md:size-12" name="simple-icons:vercel" />
-
+  </div>
+  <div class="mt-8 flex flex-wrap justify-center gap-3">
+    <Link href="/pricing" size="md">Graduation Photography</Link>
+    <Link href="/pricing" size="md" style="outline">Services Offered</Link>
+    <Link href="/portfolio" size="md" style="outline">See Portfolio</Link>
   </div>
 </div>

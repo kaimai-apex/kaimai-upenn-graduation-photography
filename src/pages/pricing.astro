@@ -6,70 +6,60 @@ import PricingCard from "@/components/pricing.astro";
 
 const pricing = [
   {
-    name: "Personal",
-    price: "Free",
+    name: "Campus Mini",
+    description: "A quick, polished session for classic graduation portraits.",
+    price: "$80",
     popular: false,
     features: [
-      "Lifetime free",
-      "Up to 3 users",
-      "Unlimited Pages",
-      "Astro Sub domain",
-      "Basic Integrations",
-      "Community Support",
+      "45-minute session",
+      "Up to 3 campus locations",
+      "20 professionally edited images",
     ],
     button: {
-      text: "Get Started",
-      link: "/",
+      text: "Book Session",
+      link: "/contact",
     },
   },
   {
-    name: "Startup",
-    price: {
-      monthly: "$19",
-      annual: "$16",
-      discount: "10%",
-      original: "$24",
-    },
+    name: "Signature Graduation",
+    description: "A full, relaxed experience with flexibility and variety.",
+    price: "$140",
     popular: true,
     features: [
-      "All Free Features",
-      "Up to 20 users",
-      "20 Custom domains",
-      "Unlimited Collaborators",
-      "Advanced Integrations",
-      "Priority Support",
+      "90-minute session",
+      "Multiple campus locations",
+      "Unlimited photos taken",
+      "Full gallery of edited images",
     ],
     button: {
-      text: "Get Started",
-      link: "#",
+      text: "Book Session",
+      link: "/contact",
     },
   },
   {
-    name: "Enterprise",
+    name: "Group and Family Grad",
+    description: "Perfect for friends, families, and graduation celebrations.",
     price: "Custom",
     popular: false,
     features: [
-      "All Pro Features",
-      "Unlimited Custom domains",
-      "99.99% Uptime SLA",
-      "SAML & SSO Integration",
-      "Dedicated Account Manager",
-      "24/7 Phone Support",
+      "Small groups: typically $80-$120 per person",
+      "Large groups: custom quote based on size and needs",
+      "Priority booking during commencement week",
     ],
     button: {
-      text: "Contact us",
+      text: "Book Session",
       link: "/contact",
     },
   },
 ];
 ---
 
-<Layout title="Pricing">
+<Layout title="Graduation Services">
   <Container>
     <Sectionhead>
-      <Fragment slot="title">Pricing</Fragment>
+      <Fragment slot="title">Graduation Packages</Fragment>
       <Fragment slot="desc">
-        Simple & Predictable pricing. No Surprises.
+        UPenn-focused photography packages for graduates in Philadelphia.
       </Fragment>
     </Sectionhead>
 
@@ -77,5 +67,8 @@ const pricing = [
       class="grid md:grid-cols-3 gap-10 mx-auto max-w-(--breakpoint-lg) mt-12">
       {pricing.map((item) => <PricingCard plan={item} />)}
     </div>
+    <p class="text-center text-sm text-slate-500 mt-8">
+      All sessions include professional editing and colorgrading.
+    </p>
   </Container>
 </Layout>

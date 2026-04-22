@@ -1,10 +1,10 @@
 ---
 draft: false
-name: "Janette Lynch"
-title: "Senior Director"
+name: "Maya Tran"
+title: "Second Photographer"
 avatar: {
     src: "https://images.unsplash.com/photo-1580489944761-15a19d654956?&fit=crop&w=280",
-    alt: "Janette Lynch"
+    alt: "Maya Tran portrait"
 }
-publishDate: "2022-11-07 15:39"
+publishDate: "2025-01-07 15:39"
 ---

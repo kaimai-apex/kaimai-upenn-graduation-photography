@@ -1,5 +1,4 @@
 ---
-import Contactform from "@/components/contactform.astro";
 import Container from "@/components/container.astro";
 import Sectionhead from "@/components/sectionhead.astro";
 import Layout from "@/layouts/Layout.astro";
@@ -10,34 +9,39 @@ import { Icon } from "astro-icon/components";
   <Container>
     <Sectionhead>
       <Fragment slot="title">Contact</Fragment>
-      <Fragment slot="desc">We are a here to help.</Fragment>
+      <Fragment slot="desc">Get in touch with Kai Mai Photography.</Fragment>
     </Sectionhead>
 
-    <div class="grid md:grid-cols-2 gap-10 mx-auto max-w-4xl mt-16">
-      <div>
-        <h2 class="font-medium text-2xl text-gray-800">Contact Astroship</h2>
-        <p class="text-lg leading-relaxed text-slate-500 mt-3">
-          Have something to say? We are here to help. Fill up the form or send
-          email or call phone.
-        </p>
-        <div class="mt-5">
-          <div class="flex items-center mt-2 space-x-2 text-gray-600">
-            <Icon class="text-gray-400 w-4 h-4" name="uil:map-marker" />
-            <span>1734 Sanfransico, CA 93063</span>
-          </div><div class="flex items-center mt-2 space-x-2 text-gray-600">
-            <Icon class="text-gray-400 w-4 h-4" name="uil:envelope" /><a
-              href="mailto:hello@astroshipstarter.com"
-              >hello@astroshipstarter.com</a
-            >
-          </div><div class="flex items-center mt-2 space-x-2 text-gray-600">
-            <Icon class="text-gray-400 w-4 h-4" name="uil:phone" /><a
-              href="tel:+1 (987) 4587 899">+1 (987) 4587 899</a
+    <div class="mx-auto max-w-3xl mt-16 flex justify-center">
+      <div class="text-center">
+        <div class="mt-5 space-y-3 inline-flex flex-col items-center">
+          <div class="flex items-center space-x-2 text-gray-600">
+            <Icon class="text-gray-400 w-4 h-4" name="uil:envelope" />
+            <a href="mailto:kaimaifoto@gmail.com">kaimaifoto@gmail.com</a>
+          </div>
+          <div class="flex items-center space-x-2 text-gray-600">
+            <Icon class="text-gray-400 w-4 h-4" name="uil:instagram" />
+            <a
+              href="https://www.instagram.com/kaimaiphotography/"
+              target="_blank"
+              rel="noopener"
+              >@kaimaiphotography</a
             >
           </div>
         </div>
-      </div>
-      <div>
-        <Contactform />
+
+        <h2 class="font-medium text-2xl text-gray-800 mt-10">Schedule a Grad Shoot</h2>
+        <p class="text-lg leading-relaxed text-slate-500 mt-3">
+          schedule your grad shoot today
+        </p>
+        <a
+          href="http://calendly.com/kaimaifoto/30min"
+          target="_blank"
+          rel="noopener"
+          class="inline-flex items-center gap-2 mt-4 px-5 py-2.5 rounded-sm text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200 bg-black text-white hover:bg-gray-800 border-2 border-transparent">
+          <Icon class="w-4 h-4 text-white" name="simple-icons:calendly" />
+          Book on Calendly
+        </a>
       </div>
     </div>
   </Container>

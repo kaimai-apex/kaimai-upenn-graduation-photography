@@ -1,6 +1,4 @@
 ---
-import { Picture } from "astro:assets";
-import heroImage from "@/assets/hero.png";
 import Link from "@/components/ui/link.astro";
 import { Icon } from "astro-icon/components";
 ---
@@ -8,45 +6,48 @@ import { Icon } from "astro-icon/components";
 <main
   class="grid lg:grid-cols-2 place-items-center pt-16 pb-8 md:pt-12 md:pb-24">
   <div class="py-6 md:order-1 hidden md:block">
-    <Picture
-      src={heroImage}
-      alt="Astronaut in the air"
-      widths={[200, 400, 600]}
-      sizes="(max-width: 800px) 100vw, 620px"
+    <img
+      src="/hero.jpg"
+      alt="Bride and groom at sunset portrait session"
+      class="w-full h-auto"
       loading="eager"
-      format="avif"
+      decoding="sync"
     />
   </div>
   <div>
     <h1
       class="text-5xl lg:text-6xl xl:text-7xl font-bold lg:tracking-tight xl:tracking-tighter">
-      Marketing website done with Astro
+      UPenn 2026 Graduation Portraits for Individuals & Groups
     </h1>
     <p class="text-lg mt-4 text-slate-600 max-w-xl">
-      Astroship is a starter template for startups, marketing websites & landing
-      pages.<wbr /> Built with Astro.build and TailwindCSS. You can quickly create
-      any website with this starter.
+      By Kai, a Philadelphia-based photographer and University of Pennsylvania
+      graduate, creating timeless portraits with clean composition and a modern,
+      refined style.
     </p>
     <div class="mt-6 flex flex-col sm:flex-row gap-3">
       <Link
-        href="#"
-        href="https://web3templates.com/templates/astroship-starter-website-template-for-astro"
-        target="_blank"
-        class="flex gap-1 items-center justify-center"
-        rel="noopener">
-        <Icon class="text-white w-5 h-5" name="bx:bxs-cloud-download" />
-
-        Download for Free
+        href="/pricing"
+        class="flex gap-1 items-center justify-center">
+        <Icon class="text-white w-5 h-5" name="bx:bxs-camera" />
+        Graduation Services
       </Link>
       <Link
         size="lg"
         style="outline"
+        href="/portfolio"
+        class="flex gap-1 items-center justify-center">
+        <Icon class="text-black w-4 h-4" name="bx:bxs-photo-album" />
+        See Portfolio
+      </Link>
+      <Link
+        size="lg"
+        style="outline"
+        href="https://www.instagram.com/kaimaiphotography/"
+        target="_blank"
         rel="noopener"
-        href="https://github.com/surjithctly/astroship"
-        class="flex gap-1 items-center justify-center"
-        target="_blank">
-        <Icon class="text-black w-4 h-4" name="bx:bxl-github" />
-        GitHub Repo
+        class="flex gap-1 items-center justify-center">
+        <Icon class="text-black w-4 h-4" name="simple-icons:instagram" />
+        Instagram
       </Link>
     </div>
   </div>
